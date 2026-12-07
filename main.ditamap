@@ -5,4 +5,5 @@
   <topicref href="topics/intro.dita"/>
   <topicref href="topics/install.dita"/>
   <topicref href="external/notes.dita"/>
+  <topicref href="external/common/README.md" format="markdown"/>
 </map>
