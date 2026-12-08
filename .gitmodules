@@ -4,3 +4,6 @@
 [submodule "external/broken"]
 	path = external/broken
 	url = https://github.com/cristibanica/cf10025-missing.git
+[submodule "shared"]
+	path = shared
+	url = https://github.com/oxygenxml/dita-project-best-practices.git

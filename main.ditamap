@@ -6,4 +6,7 @@
   <topicref href="topics/install.dita"/>
   <topicref href="external/notes.dita"/>
   <topicref href="external/common/README.md" format="markdown"/>
+  <topicref href="topics/shared-links.dita"/>
+  <topicref href="shared/topics/ui.dita"/>
+  <topicref href="shared/talking-circle.ditamap" format="ditamap"/>
 </map>

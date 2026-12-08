@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
+<topic id="shared_links">
+  <title>Links to the shared submodule</title>
+  <body>
+    <p>Installation topic from the submodule: <xref href="../shared/topics/installation.dita"/>.</p>
+    <p>Login screen from the submodule: <xref href="../shared/topics/login_screen.dita"/>.</p>
+    <p conref="../shared/reuse/reusableComponents.dita#reusableComponents/unistall_advice"/>
+    <image href="../shared/images/talk_screen.png"/>
+  </body>
+</topic>
