@@ -7,3 +7,6 @@
 [submodule "shared"]
 	path = shared
 	url = https://github.com/oxygenxml/dita-project-best-practices.git
+[submodule "sky1"]
+	path = sky1
+	url = https://github.com/githubtraining/example-dependency.git
