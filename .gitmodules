@@ -1,5 +1,5 @@
-[submodule "external/common"]
-	path = external/common
+[submodule "external/common2"]
+	path = external/common2
 	url = https://github.com/githubtraining/example-dependency.git
 [submodule "external/broken"]
 	path = external/broken
