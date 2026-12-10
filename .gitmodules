@@ -7,3 +7,6 @@
 [submodule "shared"]
 	path = shared
 	url = https://github.com/oxygenxml/dita-project-best-practices.git
+[submodule "fold9"]
+	path = fold9
+	url = https://github.com/githubtraining/example-dependency.git
