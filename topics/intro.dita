@@ -3,6 +3,6 @@
 <topic id="intro">
   <title>Topic intro</title>
   <body>
-    <p>Project topic intro. Changed on the source branch.</p>
+    <p>Project topic intro. Changed on the destination branch.</p>
   </body>
 </topic>
