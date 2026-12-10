@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE topic PUBLIC "-//OASIS//DTD DITA Topic//EN" "topic.dtd">
-<topic id="extra5">
-  <title>Extra 5</title>
+<topic id="inside5">
+  <title>Inside 5</title>
   <body>
-    <p>Topic extra5 (a).</p>
+    <p>Topic inside the folder extra5.dita (a).</p>
   </body>
 </topic>
