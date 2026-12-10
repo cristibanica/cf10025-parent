@@ -3,7 +3,7 @@
 <map>
   <title>CF-10025 test map</title>
   <topicref href="topics/intro.dita"/>
-  <topicref href="topics/install.dita"/>
+  <topicref href="topics/setup.dita"/>
   <topicref href="external/notes.dita"/>
   <topicref href="external/common/README.md" format="markdown"/>
   <topicref href="topics/shared-links.dita"/>
